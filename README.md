@@ -6,7 +6,7 @@ A lightweight maps app built with [Leaflet.js](https://leafletjs.com/) and the [
 
 - Interactive map powered by OpenStreetMap
 - Search any place using the Nominatim geocoding API
-- Click "Go" or press Enter to jump to a location and drop a pin
+- Click **Go** or press **Enter** to jump to a location and drop a pin
 
 ## Running locally
 
